@@ -1,0 +1,19 @@
+# <name> workflow.   Open with:  tabs run <name>
+#
+# Format
+#   @window screen=NAME         start a window placed on screen NAME (screens.conf)
+#   @window bounds=x1,y1,x2,y2   start a window at explicit pixel bounds
+#   <url>                        one tab per line, under the current @window
+#   # ...                        comments and blank lines are ignored
+#
+# URLs before the first @window all go into one default-position window.
+# Override placement at run time:  tabs run <name> --screen left
+# Preview without opening:         tabs run <name> --dry-run
+
+@window screen=middle
+https://example.com
+
+# @window screen=left
+# https://github.com/you/repo
+# https://github.com/you/repo/pulls
+# https://github.com/you/repo/issues

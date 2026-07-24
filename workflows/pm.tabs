@@ -1,0 +1,19 @@
+# pm — project-management tabs.   Open with:  pm        (= tabs run pm)
+#                                 Preview with: pm --dry-run
+#                                 One screen:   pm --screen middle
+#
+# Each "@window screen=NAME" opens its own browser window on that monitor
+# (screen names are defined in screens.conf). Add more URLs under any block,
+# one URL per line. Lines starting with # are comments.
+
+@window screen=left
+# reMINDer app (production)
+https://app.reminderapp.dev/
+
+@window screen=middle
+# NASA-IMPACT project board
+https://github.com/orgs/NASA-IMPACT/projects/39/views/12
+
+@window screen=right
+# Disasters Learning Portal repo
+https://github.com/Disasters-Learning-Portal/disasters-portal

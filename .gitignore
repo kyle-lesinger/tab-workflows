@@ -1,0 +1,7 @@
+# machine-specific / runtime state (lives in ~/.config/tab-workflows, never here)
+screens.conf
+.pm-windows
+*.local.tabs
+
+# macOS
+.DS_Store
